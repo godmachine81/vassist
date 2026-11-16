@@ -1,0 +1,17 @@
+# Core dependencies
+python-dotenv>=1.0.0
+requests>=2.31.0
+pydantic>=2.5.0
+click>=8.1.0
+rich>=13.7.0
+
+# For local LLM inference (optional)
+# torch>=2.0.0
+# transformers>=4.37.0
+# accelerate>=0.25.0
+
+# For vector database (optional, for similarity search)
+# chromadb>=0.4.0
+
+# For CLI enhancements
+textual>=0.45.0

@@ -1,0 +1,435 @@
+{
+  "sample_size": 10,
+  "generated_reviews": [
+    {
+      "id": "28a21e1f",
+      "product": {
+        "name": " TAPEBEAR High Temp Tape Heat Resistant Up To 500\u2109(260\u2103) 50mm x108FT x3Rolls",
+        "description": null,
+        "features": null,
+        "category": "general",
+        "price": null,
+        "brand": null,
+        "model": null,
+        "specs": null,
+        "use_case": null
+      },
+      "findings": " TAPEBEAR High Temp Tape Heat Resistant Up To 500\u2109(260\u2103) 50mm x108FT x3Rolls performs as expected",
+      "rating": 4,
+      "text": "I use a good bit, and is one of those things you don't think about until you need it. Took it out in the workshop, and it handles it. Four stars because the mount could be better. A solid choice. For what I need, it improves results.",
+      "persona": "Ricky, Kentucky",
+      "notes": null,
+      "tags": [
+        "general",
+        "4-star"
+      ],
+      "created_at": "2026-11-16T04:10:59.491404"
+    },
+    {
+      "id": "0009ca00",
+      "product": {
+        "name": " Premium Tape (60 Pack) \u2013 Pre-Cut Flexible Woven Cotton Strips",
+        "description": null,
+        "features": null,
+        "category": "general",
+        "price": null,
+        "brand": null,
+        "model": null,
+        "specs": null,
+        "use_case": null
+      },
+      "findings": " Premium Tape (60 Pack) \u2013 Pre-Cut Flexible Woven Cotton Strips performs as expected",
+      "rating": 5,
+      "text": "I use a good bit, and is one of those things you don't think about until you need it. I used it for what I need, and it did the job. Unlike the last one I bought, this is more durable. Does what it says, no drama. It use without any issues.",
+      "persona": "Ricky, Kentucky",
+      "notes": null,
+      "tags": [
+        "general",
+        "5-star"
+      ],
+      "created_at": "2026-11-16T04:10:59.491481"
+    },
+    {
+      "id": "7df55b16",
+      "product": {
+        "name": " Aluminum Foil Tape for HVAC Heat Duct Sealing and Repairs",
+        "description": null,
+        "features": null,
+        "category": "general",
+        "price": null,
+        "brand": null,
+        "model": null,
+        "specs": null,
+        "use_case": null
+      },
+      "findings": " Aluminum Foil Tape for HVAC Heat Duct Sealing and Repairs performs as expected",
+      "rating": 5,
+      "text": "I work with a good bit, and is one of those things you don't think about until you need it. Took it out in the truck, and it performs well. Unlike what I had before, this works more reliably. Does its one job right. The build is reliable.",
+      "persona": "Ricky, Kentucky",
+      "notes": null,
+      "tags": [
+        "general",
+        "5-star"
+      ],
+      "created_at": "2026-11-16T04:10:59.491537"
+    },
+    {
+      "id": "c8123773",
+      "product": {
+        "name": " NMO Antenna Mount 3/4\" Hole Connector for RG58 RG142 Coaxial Cable",
+        "description": null,
+        "features": null,
+        "category": "general",
+        "price": null,
+        "brand": null,
+        "model": null,
+        "specs": null,
+        "use_case": null
+      },
+      "findings": " NMO Antenna Mount 3/4\" Hole Connector for RG58 RG142 Coaxial Cable performs as expected",
+      "rating": 5,
+      "text": "I picked up to replace an old one, and it handles it. Took it out in the field, and it works great. Unlike similar products, this lasts longer. Good product, worth the price. It work with without problems.",
+      "persona": "Ricky, Kentucky",
+      "notes": null,
+      "tags": [
+        "general",
+        "5-star"
+      ],
+      "created_at": "2026-11-16T04:10:59.491583"
+    },
+    {
+      "id": "b8814516",
+      "product": {
+        "name": " Gold Plated 75 to 300 Ohm Matching Transformer",
+        "description": null,
+        "features": null,
+        "category": "general",
+        "price": null,
+        "brand": null,
+        "model": null,
+        "specs": null,
+        "use_case": null
+      },
+      "findings": " Gold Plated 75 to 300 Ohm Matching Transformer performs as expected",
+      "rating": 5,
+      "text": "I keep around for what I need, and it solves the problem. After several projects of use, it works like new. Unlike similar products, this works more reliably. Good product, worth the price. It use without complaints.",
+      "persona": "Ricky, Kentucky",
+      "notes": null,
+      "tags": [
+        "general",
+        "5-star"
+      ],
+      "created_at": "2026-11-16T04:10:59.491626"
+    },
+    {
+      "id": "acfa1f5a",
+      "product": {
+        "name": " Universal Holster for Rost Martin RM1C, CZ Shadow 2 Carry & 100+ Pistols",
+        "description": null,
+        "features": null,
+        "category": "general",
+        "price": null,
+        "brand": null,
+        "model": null,
+        "specs": null,
+        "use_case": null
+      },
+      "findings": " Universal Holster for Rost Martin RM1C, CZ Shadow 2 Carry & 100+ Pistols performs as expected",
+      "rating": 5,
+      "text": "I picked up to fix an issue, and it performs well. I used it for what I need, and it performed well. Unlike the last one I bought, this works more reliably. Does its one job right. The material is durable.",
+      "persona": "Ricky, Kentucky",
+      "notes": null,
+      "tags": [
+        "general",
+        "5-star"
+      ],
+      "created_at": "2026-11-16T04:10:59.491667"
+    },
+    {
+      "id": "3dc84648",
+      "product": {
+        "name": " WANLINCOM Two Way Radio UHF Antenna",
+        "description": null,
+        "features": null,
+        "category": "general",
+        "price": null,
+        "brand": null,
+        "model": null,
+        "specs": null,
+        "use_case": null
+      },
+      "findings": " WANLINCOM Two Way Radio UHF Antenna performs as expected",
+      "rating": 5,
+      "text": "I picked up to try something new, and it handles it. Took it out in the field, and it works great. Unlike other brands, this lasts longer. Does its one job right. The build is durable.",
+      "persona": "Ricky, Kentucky",
+      "notes": null,
+      "tags": [
+        "general",
+        "5-star"
+      ],
+      "created_at": "2026-11-16T04:10:59.491710"
+    },
+    {
+      "id": "e041e40c",
+      "product": {
+        "name": " YYDSLEE Replacement Roller Brush & Filter for Tineco Floor One Stretch S6",
+        "description": null,
+        "features": null,
+        "category": "general",
+        "price": null,
+        "brand": null,
+        "model": null,
+        "specs": null,
+        "use_case": null
+      },
+      "findings": " YYDSLEE Replacement Roller Brush & Filter for Tineco Floor One Stretch S6 performs as expected",
+      "rating": 5,
+      "text": "I picked up to handle a specific task, and it delivers. I used it for what I need, and it worked perfectly. Unlike other brands, this lasts longer. Good product, worth the price. The quality is well-made.",
+      "persona": "Ricky, Kentucky",
+      "notes": null,
+      "tags": [
+        "general",
+        "5-star"
+      ],
+      "created_at": "2026-11-16T04:10:59.491750"
+    },
+    {
+      "id": "e4f4122e",
+      "product": {
+        "name": " LELONER 9900 Waterproof Silicone Sealant",
+        "description": null,
+        "features": null,
+        "category": "general",
+        "price": null,
+        "brand": null,
+        "model": null,
+        "specs": null,
+        "use_case": null
+      },
+      "findings": " LELONER 9900 Waterproof Silicone Sealant performs as expected",
+      "rating": 5,
+      "text": "I need for what I need, and it did the job. I used it for what I need, and it performed well. Unlike similar products, this lasts longer. Would buy again for what I need. The construction is sturdy.",
+      "persona": "Ricky, Kentucky",
+      "notes": null,
+      "tags": [
+        "general",
+        "5-star"
+      ],
+      "created_at": "2026-11-16T04:10:59.491814"
+    },
+    {
+      "id": "8d877495",
+      "product": {
+        "name": "Product 10",
+        "description": null,
+        "features": null,
+        "category": "general",
+        "price": null,
+        "brand": null,
+        "model": null,
+        "specs": null,
+        "use_case": null
+      },
+      "findings": "Product 10 performs as expected",
+      "rating": 5,
+      "text": "I picked up product to handle a specific task, and it delivers. I used it for what I need, and it performed well. Unlike the last one I bought, this performs better. Hard to argue with that. I use it a lot.",
+      "persona": "Ricky, Kentucky",
+      "notes": null,
+      "tags": [
+        "general",
+        "5-star"
+      ],
+      "created_at": "2026-11-16T04:10:59.491865"
+    }
+  ],
+  "validation_results": [
+    {
+      "review_id": 1,
+      "validation": {
+        "valid": false,
+        "issues": [
+          "Review is too short"
+        ],
+        "suggestions": [
+          "Add more details and context"
+        ],
+        "score": 90
+      }
+    },
+    {
+      "review_id": 2,
+      "validation": {
+        "valid": true,
+        "issues": [],
+        "suggestions": [],
+        "score": 100
+      }
+    },
+    {
+      "review_id": 3,
+      "validation": {
+        "valid": false,
+        "issues": [
+          "Review is too short"
+        ],
+        "suggestions": [
+          "Add more details and context"
+        ],
+        "score": 90
+      }
+    },
+    {
+      "review_id": 4,
+      "validation": {
+        "valid": false,
+        "issues": [
+          "Review is too short"
+        ],
+        "suggestions": [
+          "Add more details and context"
+        ],
+        "score": 90
+      }
+    },
+    {
+      "review_id": 5,
+      "validation": {
+        "valid": false,
+        "issues": [
+          "Review is too short"
+        ],
+        "suggestions": [
+          "Add more details and context"
+        ],
+        "score": 90
+      }
+    },
+    {
+      "review_id": 6,
+      "validation": {
+        "valid": false,
+        "issues": [
+          "Review is too short"
+        ],
+        "suggestions": [
+          "Add more details and context"
+        ],
+        "score": 90
+      }
+    },
+    {
+      "review_id": 7,
+      "validation": {
+        "valid": false,
+        "issues": [
+          "Review is too short"
+        ],
+        "suggestions": [
+          "Add more details and context"
+        ],
+        "score": 90
+      }
+    },
+    {
+      "review_id": 8,
+      "validation": {
+        "valid": false,
+        "issues": [
+          "Review is too short"
+        ],
+        "suggestions": [
+          "Add more details and context"
+        ],
+        "score": 90
+      }
+    },
+    {
+      "review_id": 9,
+      "validation": {
+        "valid": false,
+        "issues": [
+          "Review is too short"
+        ],
+        "suggestions": [
+          "Add more details and context"
+        ],
+        "score": 90
+      }
+    },
+    {
+      "review_id": 10,
+      "validation": {
+        "valid": false,
+        "issues": [
+          "Review is too short"
+        ],
+        "suggestions": [
+          "Add more details and context"
+        ],
+        "score": 90
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "original_rating": 5,
+      "generated_rating": 4,
+      "original_length": 97,
+      "generated_length": 47
+    },
+    {
+      "original_rating": 5,
+      "generated_rating": 5,
+      "original_length": 101,
+      "generated_length": 52
+    },
+    {
+      "original_rating": 5,
+      "generated_rating": 5,
+      "original_length": 104,
+      "generated_length": 48
+    },
+    {
+      "original_rating": 5,
+      "generated_rating": 5,
+      "original_length": 88,
+      "generated_length": 38
+    },
+    {
+      "original_rating": 5,
+      "generated_rating": 5,
+      "original_length": 92,
+      "generated_length": 37
+    },
+    {
+      "original_rating": 5,
+      "generated_rating": 5,
+      "original_length": 90,
+      "generated_length": 41
+    },
+    {
+      "original_rating": 4,
+      "generated_rating": 5,
+      "original_length": 100,
+      "generated_length": 36
+    },
+    {
+      "original_rating": 5,
+      "generated_rating": 5,
+      "original_length": 79,
+      "generated_length": 37
+    },
+    {
+      "original_rating": 5,
+      "generated_rating": 5,
+      "original_length": 79,
+      "generated_length": 39
+    },
+    {
+      "original_rating": 5,
+      "generated_rating": 5,
+      "original_length": 87,
+      "generated_length": 42
+    }
+  ]
+}
